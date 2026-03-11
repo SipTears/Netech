@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://e.erw.cc/e.xml"
+#EXTM3U url-tvg="http://e.erw.cc/all.xml.gz"
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gitee.com/chilinha/mytv/raw/master/logos/cctv1.png" group-title="中央频道",CCTV-1综合
 http://192.168.50.1:8888/rtp/225.1.1.120:5002
 #EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://gitee.com/chilinha/mytv/raw/master/logos/cctv2.png" group-title="中央频道",CCTV-2财经
